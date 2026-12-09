@@ -1,0 +1,8 @@
+class,train,val,test,total
+Bird-drop,90,20,21,131
+Clean,126,26,29,181
+Dusty,125,29,23,177
+Electrical-damage,54,16,14,84
+Physical-damage,52,9,8,69
+Snow-covered,104,20,24,148
+Total,551,120,119,790

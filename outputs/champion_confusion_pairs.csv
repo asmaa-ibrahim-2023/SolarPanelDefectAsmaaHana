@@ -1,0 +1,15 @@
+,count
+"('Bird-drop', 'Dusty')",3
+"('Dusty', 'Clean')",3
+"('Clean', 'Dusty')",2
+"('Bird-drop', 'Physical-damage')",1
+"('Bird-drop', 'Electrical-damage')",1
+"('Bird-drop', 'Clean')",1
+"('Dusty', 'Bird-drop')",1
+"('Electrical-damage', 'Snow-covered')",1
+"('Electrical-damage', 'Bird-drop')",1
+"('Electrical-damage', 'Physical-damage')",1
+"('Physical-damage', 'Clean')",1
+"('Physical-damage', 'Snow-covered')",1
+"('Physical-damage', 'Bird-drop')",1
+"('Snow-covered', 'Dusty')",1

@@ -1,0 +1,3 @@
+champion,other,alias,champion_only_correct,other_only_correct,acc_champion,acc_other,mcnemar_exact_p
+resnet50,efficientnet_b0,challenger,6,5,0.8403361344537815,0.8319327731092437,1.0
+resnet50,logreg_baseline,baseline,38,6,0.8403361344537815,0.5714285714285714,9.430375484953402e-07

@@ -1,0 +1,45 @@
+{
+  "counts": {
+    "train": {
+      "Bird-drop": 90,
+      "Clean": 126,
+      "Dusty": 125,
+      "Electrical-damage": 54,
+      "Physical-damage": 52,
+      "Snow-covered": 104,
+      "Total": 551
+    },
+    "val": {
+      "Bird-drop": 20,
+      "Clean": 26,
+      "Dusty": 29,
+      "Electrical-damage": 16,
+      "Physical-damage": 9,
+      "Snow-covered": 20,
+      "Total": 120
+    },
+    "test": {
+      "Bird-drop": 21,
+      "Clean": 29,
+      "Dusty": 23,
+      "Electrical-damage": 14,
+      "Physical-damage": 8,
+      "Snow-covered": 24,
+      "Total": 119
+    },
+    "total": {
+      "Bird-drop": 131,
+      "Clean": 181,
+      "Dusty": 177,
+      "Electrical-damage": 84,
+      "Physical-damage": 69,
+      "Snow-covered": 148,
+      "Total": 790
+    }
+  },
+  "leakage": {
+    "cross_split_pairs_strict": 0,
+    "cross_split_pairs_loose": 0
+  },
+  "seed": 42
+}

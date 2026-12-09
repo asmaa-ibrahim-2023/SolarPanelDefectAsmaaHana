@@ -1,0 +1,43 @@
+{
+  "n_images": 1574,
+  "n_unreadable": 0,
+  "n_clusters": 793,
+  "n_duplicates_removed": 781,
+  "pct_duplicates": 49.61880559085134,
+  "n_label_conflict_clusters": 3,
+  "n_unique_after_dedup": 790,
+  "provided_split_counts": {
+    "train": 929,
+    "val": 550,
+    "test": 95
+  },
+  "provided_test_images_leaking": 94,
+  "provided_val_images_leaking": 472,
+  "n_images_in_label_conflict_clusters": 18,
+  "dup_within_provided_train": 208,
+  "classes_raw": {
+    "Bird-drop": 298,
+    "Clean": 289,
+    "Dusty": 275,
+    "Snow-covered": 262,
+    "Electrical-damage": 225,
+    "Physical-damage": 225
+  },
+  "classes_unique": {
+    "Clean": 181,
+    "Dusty": 177,
+    "Snow-covered": 148,
+    "Bird-drop": 131,
+    "Electrical-damage": 84,
+    "Physical-damage": 69
+  },
+  "skipped_files_without_class": 0,
+  "size_min": [
+    149,
+    110
+  ],
+  "size_max": [
+    6240,
+    5376
+  ]
+}
