@@ -1,0 +1,16 @@
+# Python >= 3.10. Versions used on Kaggle (Dec 2026): torch 2.11, torchvision 0.26, timm, mlflow 3.x
+torch>=2.2
+torchvision>=0.17
+timm>=1.0
+mlflow>=3.0
+scikit-learn>=1.3
+scikit-image>=0.22
+opencv-python-headless>=4.8
+numpy
+pandas
+scipy
+matplotlib
+pyyaml
+pillow
+joblib
+pytest

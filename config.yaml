@@ -1,0 +1,62 @@
+data_dir: data/raw
+out_dir: outputs
+classes:
+- Bird-drop
+- Clean
+- Dusty
+- Electrical-damage
+- Physical-damage
+- Snow-covered
+seed: 42
+train_seeds:
+- 42
+- 43
+- 44
+split:
+  train: 0.7
+  val: 0.15
+  test: 0.15
+duplicates:
+  phash_max_bits: 10
+  thumb_max_mad: 0.01
+  group_phash_bits: 14
+  group_thumb_mad: 0.03
+img_size: 224
+mlflow:
+  tracking_uri: sqlite:///mlflow.db
+  experiment: solar-defect-phase2
+  registered_model: solar-panel-classifier
+deep:
+  batch_size: 64
+  weight_decay: 0.0001
+  label_smoothing: 0.05
+  patience: 5
+  scratch:
+    lr: 0.001
+    epochs: 25
+  transfer:
+    lr1: 0.001
+    epochs1: 3
+    lr2: 0.0001
+    epochs2: 10
+  tune_grid:
+    transfer_lr2:
+    - 0.0001
+    - 0.0003
+    - 0.001
+    scratch_lr:
+    - 0.001
+classical:
+  feat_size: 128
+  logreg_C:
+  - 0.001
+  - 0.003
+  - 0.01
+  - 0.03
+  - 0.1
+  - 1
+  svm_C:
+  - 1
+  - 10
+  - 30
+  rf_trees: 300
