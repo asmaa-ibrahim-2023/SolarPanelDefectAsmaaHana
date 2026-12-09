@@ -1,0 +1,13 @@
+# data and large/derived files stay out of git
+data/
+outputs/cache/
+mlartifacts/
+mlruns/
+*.pt
+*.pth
+*.npy
+bundle/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+# mlflow.db (all runs + the Model Registry) is NOT ignored: commit it as MLflow evidence.
