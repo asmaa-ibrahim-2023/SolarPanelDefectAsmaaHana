@@ -1,0 +1,20 @@
+rel_path,true,pred,confidence,border_share
+alicjalena/pv-panel-defect-dataset/train/Bird-drop/Bird (114).jpg,Bird-drop,Dusty,0.6930831,0.33384663
+alicjalena/pv-panel-defect-dataset/train/Bird-drop/Bird (144).jpg,Bird-drop,Dusty,0.44268593,0.25381452
+alicjalena/pv-panel-defect-dataset/train/Bird-drop/Bird (2).JPG,Bird-drop,Physical-damage,0.6874632,0.259992
+alicjalena/pv-panel-defect-dataset/train/Bird-drop/Bird (210).JPG,Bird-drop,Dusty,0.6162902,0.3154813
+alicjalena/pv-panel-defect-dataset/train/Bird-drop/Bird (214).JPG,Bird-drop,Clean,0.92232496,0.31306756
+alicjalena/pv-panel-defect-dataset/train/Bird-drop/Bird (92).jpg,Bird-drop,Electrical-damage,0.90979743,0.23357254
+alicjalena/pv-panel-defect-dataset/train/Clean/Clean (109).jpg,Clean,Dusty,0.8500449,0.27898556
+alicjalena/pv-panel-defect-dataset/train/Clean/Clean (7).jpg,Clean,Dusty,0.58787906,0.33392954
+alicjalena/pv-panel-defect-dataset/train/Dusty/Dust (17).jpg,Dusty,Clean,0.91087246,0.30895376
+alicjalena/pv-panel-defect-dataset/train/Dusty/Dust (58).jpg,Dusty,Bird-drop,0.83556366,0.31496614
+alicjalena/pv-panel-defect-dataset/train/Dusty/Dust (76).jpg,Dusty,Clean,0.83658737,0.26632696
+alicjalena/pv-panel-defect-dataset/train/Dusty/Dust (77).jpg,Dusty,Clean,0.85744566,0.23576772
+alicjalena/pv-panel-defect-dataset/train/Electrical-damage/Electrical (1).jpg,Electrical-damage,Snow-covered,0.91554475,0.28835475
+alicjalena/pv-panel-defect-dataset/train/Electrical-damage/Electrical (110).jpg,Electrical-damage,Bird-drop,0.9084035,0.23353374
+alicjalena/pv-panel-defect-dataset/train/Electrical-damage/Electrical (19).jpg,Electrical-damage,Physical-damage,0.7809047,0.35031682
+alicjalena/pv-panel-defect-dataset/train/Physical-Damage/Physical (147).jpg,Physical-damage,Clean,0.89219904,0.27610058
+alicjalena/pv-panel-defect-dataset/train/Physical-Damage/Physical (40).jpg,Physical-damage,Snow-covered,0.9487942,0.27827758
+alicjalena/pv-panel-defect-dataset/train/Physical-Damage/Physical (83).jpg,Physical-damage,Bird-drop,0.91666716,0.19782764
+alicjalena/pv-panel-defect-dataset/train/Snow-Covered/Snow (28).jpg,Snow-covered,Dusty,0.603359,0.21870273
