@@ -21,7 +21,7 @@ pip install -r requirements.txt
 # put the unzipped dataset in data/raw/  (data/raw/train/Bird-drop/..., val/..., test/...)
 bash run_pipeline.sh
 mlflow ui --backend-store-uri sqlite:///mlflow.db     # browse runs and the Model Registry
-Settings live in config.yaml. Seeds: split seed 42, training seeds 42/43/44. A GPU is optional; The notebook notebooks/solar_phase2_pipeline_kaggle.ipynb runs the same scripts on a free Kaggle GPU (about 30 minutes; about 10x faster than CPU) and is saved with its outputs.
+Settings live in config.yaml. Seeds: split seed 42, training seeds 42/43/44. A GPU is optional; The notebook notebooks/solar-phase2-pipeline-kaggle.ipynb runs the same scripts on a free Kaggle GPU (about 30 minutes; about 10x faster than CPU) and is saved with its outputs.
 
 ImageNet weights: ResNet-50 uses the classic torchvision weights (resnet50-0676ba61.pth), EfficientNet-B0 the timm "RA" weights (GitHub release asset). The URL actually used is logged to MLflow as pretrained_weights.
 
@@ -42,7 +42,7 @@ config.yaml  run_pipeline.sh  requirements.txt
 solarxai/    data.py  features.py  models.py  train.py  gradcam.py  evalutil.py  common.py
 scripts/     01_audit ... 08_report
 tests/       test_leakage.py
-notebooks/   solar_phase2_pipeline_kaggle.ipynb (saved with outputs)
+notebooks/   solar-phase2-pipeline-kaggle.ipynb (saved with outputs)
 outputs/     audit, split table, results, figures   (cache is git-ignored)
 mlflow_evidence/   exported runs, registry table, screenshots
 paper/       updated paper (PDF)
