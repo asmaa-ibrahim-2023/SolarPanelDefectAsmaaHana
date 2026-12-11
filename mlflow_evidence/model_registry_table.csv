@@ -1,0 +1,7 @@
+version,family,seed,val_macro_f1,mean_val_macro_f1,aliases
+1,cnn_scratch,42,0.6766,0.6755,
+2,efficientnet_b0,44,0.8704,0.8431,
+3,logreg_baseline,44,0.4478,0.4478,
+4,random_forest,42,0.5021,0.4794,
+5,resnet50,42,0.8710,0.8449,
+6,svm_rbf,44,0.4955,0.4905,
